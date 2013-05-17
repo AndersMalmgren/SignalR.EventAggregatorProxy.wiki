@@ -1,0 +1,24 @@
+As said earlier you define a base class to tell the library which events should be forwarded to the clients.
+But this is most often not enough, if a client will receive all events fired they will probably be slowed down to a very painful experience. Also there is a security issue with letting all users see all events.
+
+For this the library has a constraint pattern.
+
+To create a constraint, Implement 
+```csharp
+SignalR.EventAggregatorProxy.EventAggregation.IEventConstraintHandler<TEvent>
+```
+Or inherit the abstract base class
+```csharp
+SignalR.EventAggregatorProxy.EventAggregation.EventConstraintHandler<TEvent>
+```
+
+It has one method that you need to implement, _Allow_ 
+```csharp
+bool Allow(TEvent message, string username, dynamic constraint);
+```
+
+* First argument is the actual message with its data.
+* Second argument is the username of the user that will receive the event.
+* Third argument is a optional dynamic object, its defined on the client and contains data that you can use to constraint the event. See here [how to use it client side](https://github.com/AndersMalmgren/SignalR.EventAggregatorProxy/wiki/Client-side-listeners).
+
+Return true if you want to forward this specific event to said user.
