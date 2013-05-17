@@ -12,7 +12,7 @@ Also register the client side library
 From your code register a javascript class as a listener like
 ```javascript
 ViewModel = function() {
-   signalR.EventAggregator.subscribe(MyApp.Events.TestEvent, this.onTestEvent, this, { id: 20 });
+   signalR.eventAggregator.subscribe(MyApp.Events.TestEvent, this.onTestEvent, this, { id: 20 });
 };
 ```
 
@@ -21,13 +21,13 @@ ViewModel = function() {
 * Third argument is the context that you want for the function, typically _this_.
 * Fourth argument is optional, its value will be sent server side and be used to constraint which events the client should receive. Note that for this to work you need to implement 
 ```csharp
-SignalR.EventAggregatorProxy.EventAggregation.IEventConstraintHandler<MyApp.Events.TestEvent>
+SignalR.eventAggregatorProxy.EventAggregation.IEventConstraintHandler<MyApp.Events.TestEvent>
 ```
 
 ### Unsubscribe
 When a SignalR connection dies all subscriptions for that listener will be terminated, but if your app is a SPA (Single Page Application) then you need to unsubscribe to messages when changing ViewModel. 
 ```javascript
-signalR.EventAggregator.unsubscribe(this);
+signalR.eventAggregator.unsubscribe(this);
 ```
 The reference sent into _unsubscribe_ must be the same as the context sent into _subscribe_.
 
@@ -42,9 +42,9 @@ MyApp.ClientEvent = function(data) {
 ```
 * Subscribe to it
 ```javascript
-signalR.EventAggregator.subscribe(MyApp.ClientEvent, this.onClientEvent, this);
+signalR.eventAggregator.subscribe(MyApp.ClientEvent, this.onClientEvent, this);
 ```
 * Publish
 ```javascript
-signalR.EventAggregator.publish(new MyApp.ClientEvent("data"));
+signalR.eventAggregator.publish(new MyApp.ClientEvent("data"));
 ```
