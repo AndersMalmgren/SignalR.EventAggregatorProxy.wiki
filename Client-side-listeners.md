@@ -32,7 +32,7 @@ signalR.eventAggregator.unsubscribe(this);
 The reference sent into _unsubscribe_ must be the same as the context sent into _subscribe_.
 
 ### Publish client side events
-You can also use client side event aggregator to publish and subscribe to local client side events. This is a powerful and decoupled way of communicating between models and services.
+You can also use the client side event aggregator to publish and subscribe to local client side events. This is a powerful and decoupled way of communicating between models and services.
 
 * First declare a event
 ```javascript
