@@ -1,1 +1,12 @@
-Welcome to the SignalR.EventAggregatorProxy wiki!
+### Welcome to the SignalR.EventAggregatorProxy wiki!
+
+SignalR.EventAggregatorProxy is a Event Aggregation (Service bus) proxy for SignalR, it enables automatic forwarding of server side events to the client. It also provides a way of determine if events should be forwarded to specific clients.
+
+* Install using nuget
+```
+Install-Package SignalR.EventAggregatorProxy 
+```
+* Start with hooking up the [event proxy](https://github.com/AndersMalmgren/SignalR.EventAggregatorProxy/wiki/Register-event-proxy).
+* [Create a proxy for your service bus](https://github.com/AndersMalmgren/SignalR.EventAggregatorProxy/wiki/Handle-events-server-side).
+* [Hook up client side listeners](https://github.com/AndersMalmgren/SignalR.EventAggregatorProxy/wiki/Client-side-listeners).
+* [Hook up constraint handlers](https://github.com/AndersMalmgren/SignalR.EventAggregatorProxy/wiki/Implement-constraint-handlers).
