@@ -21,7 +21,7 @@ ViewModel = function() {
 * Third argument is the context that you want for the function, typically _this_.
 * Fourth argument is optional, its value will be sent server side and be used to constraint which events the client should receive. Note that for this to work you need to implement 
 ```csharp
-SignalR.eventAggregatorProxy.EventAggregation.IEventConstraintHandler<MyApp.Events.TestEvent>
+SignalR.EventAggregatorProxy.EventAggregation.IEventConstraintHandler<MyApp.Events.TestEvent>
 ```
 
 ### Unsubscribe
