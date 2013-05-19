@@ -10,7 +10,7 @@ From your applications Start method do
         }
     }
 ```
-The generic argument is the base class for all events that you want to forward to clients. Do not forgot to MapHubs. The proxy uses its own Hub, _EventAggregatorProxyHub_. If you have overridden the default assembly locator make sure that MapHubs can find the above Hub.
+The generic argument is the base class for all events that you want to forward to clients. Do not forget to MapHubs. The proxy uses its own Hub, _EventAggregatorProxyHub_. If you have overridden the default assembly locator make sure that MapHubs can find the above Hub.
 
 RouteTable.Routes.MapEventProxy will inject a dynamic script with all event types declared, register this script like
 ```csharp
