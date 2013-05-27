@@ -1,5 +1,5 @@
 You can use events with generic arguments from version 0.2.21.0
-* Declare a generic event server side that inherits you base event.
+* Declare a generic event server side that inherits your base event.
 ```csharp
 public class MyGenericEvent<T> : EventBase 
 {
