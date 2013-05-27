@@ -9,4 +9,5 @@ Install-Package SignalR.EventAggregatorProxy
 * Start with hooking up the [event proxy](https://github.com/AndersMalmgren/SignalR.EventAggregatorProxy/wiki/Register-event-proxy).
 * [Create a proxy for your service bus](https://github.com/AndersMalmgren/SignalR.EventAggregatorProxy/wiki/Handle-events-server-side).
 * [Hook up client side listeners](https://github.com/AndersMalmgren/SignalR.EventAggregatorProxy/wiki/Client-side-listeners).
+* [Generic events](https://github.com/AndersMalmgren/SignalR.EventAggregatorProxy/wiki/Generic-events).
 * [Hook up constraint handlers](https://github.com/AndersMalmgren/SignalR.EventAggregatorProxy/wiki/Implement-constraint-handlers).
