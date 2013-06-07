@@ -22,3 +22,8 @@ bool Allow(TEvent message, string username, dynamic constraint);
 * Third argument is a optional dynamic object, its defined on the client and contains data that you can use to constraint the event. See here [how to use it client side](https://github.com/AndersMalmgren/SignalR.EventAggregatorProxy/wiki/Client-side-listeners).
 
 Return true if you want to forward this specific event to said user.
+### Static typed constraint
+From version 1.1 you no longer need to use dynamic typed constraints. You can use static typed constraints. Inherit the abstract base class
+```Csharp
+SignalR.EventAggregatorProxy.EventAggregation.EventConstraintHandler<TEvent, TConstraint>
+```
