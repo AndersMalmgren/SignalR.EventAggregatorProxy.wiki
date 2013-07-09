@@ -12,3 +12,6 @@ Install-Package SignalR.EventAggregatorProxy
 * [Generic events](https://github.com/AndersMalmgren/SignalR.EventAggregatorProxy/wiki/Generic-events).
 * [Hook up constraint handlers](https://github.com/AndersMalmgren/SignalR.EventAggregatorProxy/wiki/Implement-constraint-handlers).
 * [.NET Client](https://github.com/AndersMalmgren/SignalR.EventAggregatorProxy/wiki/.NET-Client).
+
+### MVC4 Demo Project
+https://github.com/AndersMalmgren/SignalR.EventAggregatorProxy/tree/master/SignalR.EventAggregatorProxy.Demo.MVC4
