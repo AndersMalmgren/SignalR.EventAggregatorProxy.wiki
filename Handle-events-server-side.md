@@ -13,4 +13,8 @@ namespace SignalR.EventAggregatorProxy.EventAggregation
 
 When a message comes in that you want to forward just execute the Action delegate (Check it for null because maybe its not hooked up yet)
 
-The library uses the SignalR Dependency resolver to get the IEventAggregator so make sure you register this.
+The library uses the SignalR Dependency resolver to get the IEventAggregator so make sure you register this. Either with a IoC of your choice or the built in SignalR Dependency resolver
+```csharp
+var proxy = new Lazy<IEventAggregator>(() => new MyEventAggregatorProxy());
+GlobalHost.DependencyResolver.Register(typeof (IEventAggregator), () => proxy.Value);
+```
