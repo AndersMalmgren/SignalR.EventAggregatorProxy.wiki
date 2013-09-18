@@ -15,3 +15,6 @@ Install-Package SignalR.EventAggregatorProxy
 
 ### MVC4 Demo Project
 https://github.com/AndersMalmgren/SignalR.EventAggregatorProxy/tree/master/SignalR.EventAggregatorProxy.Demo.MVC4
+
+### .NET Client Demo Project
+https://github.com/AndersMalmgren/SignalR.EventAggregatorProxy/tree/master/SignalR.EventAggregatorProxy.Demo.DotNet
