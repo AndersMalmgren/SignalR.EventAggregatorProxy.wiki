@@ -10,8 +10,7 @@ public static void Configuration(IAppBuilder app)
 ```
 
 ### SignalR 1.x Pipeline
-You need to download version 1.1.67 for 1.x support
-From your applications Start method do
+You need to download version 1.1.67 for 1.x support. From your applications Start method do
 ```csharp
     public class Global : System.Web.HttpApplication
     {
