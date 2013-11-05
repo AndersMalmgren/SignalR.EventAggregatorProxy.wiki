@@ -1,4 +1,4 @@
-SignalR.EventAggregatorProxy does not depend on a specific service bus or event aggregator. So you need to create a proxy for your implemenation so that the library can hook into the events. 
+SignalR.EventAggregatorProxy does not depend on a specific service bus or event aggregator. So you need to create a proxy for your implementation so that the library can hook into the events. 
 
 Implement SignalR.EventAggregatorProxy.EventAggregation.IEventAggregator
 ```csharp
