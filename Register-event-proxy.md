@@ -9,7 +9,7 @@ public static void Configuration(IAppBuilder app)
 }
 ```
 
-### SignalR 1.x Pipeline
+### SignalR 1.x Pipeline (Deprecated)
 You need to download version 1.1.85-SignalR-1x for 1.x support. From your applications Start method do
 ```csharp
     public class Global : System.Web.HttpApplication
