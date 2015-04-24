@@ -14,12 +14,14 @@ SignalR.EventAggregatorProxy.EventAggregation.EventConstraintHandler<TEvent>
 
 It has one method that you need to implement, _Allow_ 
 ```csharp
-bool Allow(TEvent message, string username, dynamic constraint);
+bool Allow(TEvent message, ConstraintContext context, dynamic constraint);
 ```
 
 * First argument is the actual message with its data.
 * Second argument is the username of the user that will receive the event.
 * Third argument is a optional dynamic object, its defined on the client and contains data that you can use to constraint the event. See here [how to use it client side](https://github.com/AndersMalmgren/SignalR.EventAggregatorProxy/wiki/Client-side-listeners).
+
+**Note** Signature of Allow method was changed in 1.4.135, before it we used a string username instead of ConstraintContext 
 
 Return true if you want to forward this specific event to said user.
 ### Static typed constraint
