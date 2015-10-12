@@ -19,6 +19,9 @@ angular.module("MyApp", ["signalR.eventAggregator"])
     }
 ]);
 ```
+
+**NOTE** The wrapper listens to scope destroy event and unsubscribes the scope
+
 ### Publish client side events
 
 * First declare a event
