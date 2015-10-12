@@ -1,4 +1,4 @@
-Install the .NET client using 
+Install the Angular client using 
 ```
 Install-Package SignalR.EventAggregatorProxy.Client.Angular
 ```
