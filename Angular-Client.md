@@ -24,7 +24,7 @@ angular.module("MyApp", ["signalR.eventAggregator"])
 
 ### Publish client side events
 
-* First declare a event
+* First declare an event
 ```javascript
 MyApp.ClientEvent = function(data) {
    this.data = data;
