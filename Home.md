@@ -21,5 +21,5 @@ https://github.com/AndersMalmgren/SignalR.EventAggregatorProxy/tree/master/Signa
 ### .NET Client Demo Project
 https://github.com/AndersMalmgren/SignalR.EventAggregatorProxy/tree/master/SignalR.EventAggregatorProxy.Demo.DotNet
 
-### Live Demo (Dead link for the moment)
+### Live Demo
 http://malmgrens.org/signalR/
