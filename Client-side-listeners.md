@@ -8,6 +8,10 @@ Also register the client side library
 ```csharp
 @Scripts.Render("~/scripts/jquery.signalR.eventAggregator-{version}.js")
 ```
+
+**IMPORTANT** _/signalr/hubs_ needs to be included before the client side library
+
+
 ### Subscribe
 From your code register a javascript class as a listener like
 ```javascript
