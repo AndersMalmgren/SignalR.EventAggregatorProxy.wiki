@@ -9,6 +9,19 @@ public static void Configuration(IAppBuilder app)
 }
 ```
 
+### SignalR 2.x self hosted Pipeline
+The library does not require a web server to run, you can host it from a Service or Console project. 
+Calling ```app.MapEventProxy<EventBase>();``` is then redundant since part of its job is to register the event proxy script used by the JavaScript client. You need to call ```Bootstrapper.Init<EventBase>();``` instead that is normally called by _MapEventProxy_.
+
+```csharp
+public static void Configuration(IAppBuilder app)
+{
+    app.MapSignalR();
+    Bootstrapper.Init<EventBase>();
+}
+```
+**Note:** The library was designed with ASP.NET in mind and the javascript library is included into the core, your console/service project will end up with a Scripts folder containing the JavaScript client. This is not optimal and in the future we should create a nuget package .SystemWeb that includes the ASP.NET parts only and remove these from the core package.
+
 ### SignalR 1.x Pipeline (Deprecated)
 You need to download version 1.1.85-SignalR-1x for 1.x support. From your applications Start method do
 ```csharp
