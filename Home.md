@@ -6,6 +6,11 @@ SignalR.EventAggregatorProxy is a Event Aggregation (Service bus) proxy for Sign
 ```
 Install-Package SignalR.EventAggregatorProxy 
 ```
+For SystemWeb hosted projects also install
+```
+Install-Package SignalR.EventAggregatorProxy.SystemWeb 
+```
+
 * Start with hooking up the [event proxy](https://github.com/AndersMalmgren/SignalR.EventAggregatorProxy/wiki/Register-event-proxy).
 * [Create a proxy for your service bus](https://github.com/AndersMalmgren/SignalR.EventAggregatorProxy/wiki/Handle-events-server-side).
 * [Hook up client side listeners](https://github.com/AndersMalmgren/SignalR.EventAggregatorProxy/wiki/Client-side-listeners).
