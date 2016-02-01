@@ -1,4 +1,4 @@
-### SignalR 2.x Pipeline
+### SignalR 2.x SystemWeb Pipeline
 
 In your SignalR 2.0 Configure method add
 ```csharp
@@ -9,9 +9,12 @@ public static void Configuration(IAppBuilder app)
 }
 ```
 
+**NOTE** SystemWeb hosted projects needs SignalR.EventAggregatorProxy.SystemWeb from version 1.5.155
+
+
 ### SignalR 2.x self hosted Pipeline
 The library does not require a web server to run, you can host it from a Service or Console project. 
-Calling ```app.MapEventProxy<EventBase>();``` is then redundant since part of its job is to register the event proxy script used by the JavaScript client. You need to call ```Bootstrapper.Init<EventBase>();``` instead that is normally called by _MapEventProxy_.
+Calling ```app.MapEventProxy<EventBase>();``` is then redundant (And not part of Core from version 1.5.55) since part of its job is to register the event proxy script used by the JavaScript client. You need to call ```Bootstrapper.Init<EventBase>();``` instead that is normally called by _MapEventProxy_.
 
 ```csharp
 public static void Configuration(IAppBuilder app)
