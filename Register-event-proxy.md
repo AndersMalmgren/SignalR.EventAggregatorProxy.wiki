@@ -23,7 +23,6 @@ public static void Configuration(IAppBuilder app)
     Bootstrapper.Init<EventBase>();
 }
 ```
-**Note:** The library was designed with ASP.NET in mind and the javascript library is included into the core, your console/service project will end up with a Scripts folder containing the JavaScript client. This is not optimal and in the future we should create a nuget package .SystemWeb that includes the ASP.NET parts only and remove these from the core package.
 
 ### SignalR 1.x Pipeline (Deprecated)
 You need to download version 1.1.85-SignalR-1x for 1.x support. From your applications Start method do
