@@ -22,6 +22,15 @@ public void Configure(IApplicationBuilder app, IHostingEnvironment env)
     ...
 }
 ````  
+**IMPORTANT**
+You no longer tell the library which types are events by passing a generic argument with the base event. Instead you implement IEventTypeFinder and register it with the DI.
+
+```csharp
+services
+    .AddSignalREventAggregator()
+    .AddSingleton<IEventTypeFinder, EventTypeFinder>()
+```
+
 
 
 ### SignalR 2.x SystemWeb Pipeline
