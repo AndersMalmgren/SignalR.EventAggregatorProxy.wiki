@@ -20,11 +20,11 @@ Install-Package SignalR.EventAggregatorProxy.AspNetCore
 * [Angular Client](https://github.com/AndersMalmgren/SignalR.EventAggregatorProxy/wiki/Angular-Client).
 * [Declarative authorization](http://andersmalmgren.com/2014/06/12/client-server-event-aggregation-with-role-authorization/)
 
-### MVC4 Demo Project
-https://github.com/AndersMalmgren/SignalR.EventAggregatorProxy/tree/master/SignalR.EventAggregatorProxy.Demo.MVC4
+### Dot Net Core Demo Project
+https://github.com/AndersMalmgren/SignalR.EventAggregatorProxy/tree/master/SignalR.EventAggregatorProxy.Demo.AspNetCore
 
 ### .NET Client Demo Project
 https://github.com/AndersMalmgren/SignalR.EventAggregatorProxy/tree/master/SignalR.EventAggregatorProxy.Demo.DotNet
 
-### Live Demo
+### Live Demo (Old Deprecated 2.x)
 http://malmgrens.org/signalR/
