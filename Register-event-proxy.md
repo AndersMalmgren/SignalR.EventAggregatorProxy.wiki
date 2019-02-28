@@ -1,3 +1,28 @@
+### SignalR 1.x Net Core Pipeline
+The event aggeragator is setup in two steps in Startup.cs, first,
+```csharp
+public void ConfigureServices(IServiceCollection services)
+{
+    ...
+    services
+        .AddSignalREventAggregator()
+        .AddSignalR()
+
+        ...
+}
+```
+This will bind all dependencies. To register the hub and event proxy call
+```csharp
+public void Configure(IApplicationBuilder app, IHostingEnvironment env)
+{ 
+
+    app
+      .UseEventProxy()
+      .UseSignalREventAggregator();
+}
+````  
+
+
 ### SignalR 2.x SystemWeb Pipeline
 
 In your SignalR 2.0 Configure method add
