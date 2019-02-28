@@ -29,3 +29,12 @@ From version 1.1 you no longer need to use dynamic typed constraints. You can us
 ```Csharp
 SignalR.EventAggregatorProxy.EventAggregation.EventConstraintHandler<TEvent, TConstraint>
 ```
+
+### Dot Net Core
+Dot net core does not support unregistered concrete types. So you need to register all your constraint handlers
+
+```csharp
+services
+    .AddSignalREventAggregator()
+    .AddTransient<ConstrainedEventConstraintHandler>()
+```
