@@ -15,10 +15,11 @@ This will bind all dependencies. To register the hub and event proxy call
 ```csharp
 public void Configure(IApplicationBuilder app, IHostingEnvironment env)
 { 
-
+    ...
     app
       .UseEventProxy()
       .UseSignalREventAggregator();
+    ...
 }
 ````  
 
