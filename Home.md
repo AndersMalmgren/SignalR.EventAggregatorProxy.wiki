@@ -4,11 +4,11 @@ SignalR.EventAggregatorProxy is a Event Aggregation (Service bus) proxy for Sign
 
 * Install using nuget
 ```
-Install-Package SignalR.EventAggregatorProxy 
+Install-Package SignalR.EventAggregatorProxyCore 
 ```
-For SystemWeb hosted projects also install
+For Net Core hosted projects also install
 ```
-Install-Package SignalR.EventAggregatorProxy.SystemWeb 
+Install-Package SignalR.EventAggregatorProxy.AspNetCore
 ```
 
 * Start with hooking up the [event proxy](https://github.com/AndersMalmgren/SignalR.EventAggregatorProxy/wiki/Register-event-proxy).
