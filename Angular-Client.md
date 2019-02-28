@@ -1,3 +1,5 @@
+### Deprecated uses Angular 1.x and SignalR 2.x
+
 Install the Angular client using 
 ```
 Install-Package SignalR.EventAggregatorProxy.Client.Angular
