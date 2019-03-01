@@ -1,4 +1,4 @@
-### Net Core Pipeline
+### Dot Net Core Pipeline
 The event aggeragator is setup in two steps in Startup.cs, first,
 ```csharp
 public void ConfigureServices(IServiceCollection services)
