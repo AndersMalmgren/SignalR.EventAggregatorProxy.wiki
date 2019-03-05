@@ -35,3 +35,9 @@ new Vue({
 ```
 
 You can use all of the vanilla client overloads, though the context (_this_) is marshaled by Vue. This means you do not need to unsubscribe to messages even in a SPA scenario. The Vue-plugin will call unsubscribe on the **destroyed** event for you.
+
+### Publish client side events
+Just like the vanilla client you can publish events.
+```javascript
+this.publish(new MyClientSideEvent());
+```
