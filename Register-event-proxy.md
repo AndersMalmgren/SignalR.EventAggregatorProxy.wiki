@@ -23,7 +23,7 @@ public void Configure(IApplicationBuilder app, IHostingEnvironment env)
 }
 ````  
 **IMPORTANT**
-You no longer tell the library which types are events by passing a generic argument with the base event. Instead you implement IEventTypeFinder and register it with the DI.
+You no longer tell the library which types are events by passing a generic argument with the base event. Instead you implement IEventTypeFinder and register it with the DI. It should supply the library with a list of concrete types. They do not need to share same base class.
 
 ```csharp
 services
