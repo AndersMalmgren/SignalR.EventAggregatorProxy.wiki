@@ -12,6 +12,7 @@ Install-Package SignalR.EventAggregatorProxy.AspNetCore
 ```
 
 * Start with hooking up the [event proxy](https://github.com/AndersMalmgren/SignalR.EventAggregatorProxy/wiki/Register-event-proxy).
+* Or add the event proxy as a [build time CLI target](https://github.com/AndersMalmgren/SignalR.EventAggregatorProxy/wiki/Donet-CLI).
 * [Create a proxy for your service bus](https://github.com/AndersMalmgren/SignalR.EventAggregatorProxy/wiki/Handle-events-server-side).
 * [Hook up client side listeners](https://github.com/AndersMalmgren/SignalR.EventAggregatorProxy/wiki/Client-side-listeners).
 * [Generic events](https://github.com/AndersMalmgren/SignalR.EventAggregatorProxy/wiki/Generic-events).
