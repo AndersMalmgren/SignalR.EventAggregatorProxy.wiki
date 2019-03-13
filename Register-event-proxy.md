@@ -31,6 +31,9 @@ services
     .AddSingleton<IEventTypeFinder, EventTypeFinder>()
 ```
 
+### Dotnet CLI
+
+You can also benefit from buildtime generation of the event proxy by using the CLI method described [here](https://github.com/AndersMalmgren/SignalR.EventAggregatorProxy/wiki/Donet-CLI).
 
 
 ### SignalR 2.x SystemWeb Pipeline
