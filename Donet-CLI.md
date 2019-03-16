@@ -2,7 +2,7 @@
 
 The standard way of injecting your events to your javascripts is to use the eventproxy by configuring it from your _Startup.cs_ and then include it on your page. The downside of this is that its runtime only. So you will not benefit from code completion etc. We have created a Dot net core CLI project you can use.
 
-It requires you to point out the project that holds the _IEventTypeFinder_, if you have this located inside your MVC Core project its good to move it out to a separate project. If it remains inside the MVC Core project it will cripple your build times because we will need to reference all dependencies and build your mvc project again to generate the output.
+It requires you to point out the project that holds the _IEventTypeFinder_, if you have this located inside your MVC Core project its good to move it out to a separate project. If it remains inside the MVC Core project it will cripple your build times because we will need to reference all dependencies to generate the output.
 
 ### Edit csproj
 
