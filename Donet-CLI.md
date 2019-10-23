@@ -6,14 +6,14 @@ It requires you to point out the project that holds the _IEventTypeFinder_, if y
 
 ### tool-manifest
 
-First add the tool-manifest `dotnet-tools.json` file to the root of your webproject if not present. Edit the file, be sure to use the latest version, at the time of writing 3.0.238.
+First add the tool-manifest `dotnet-tools.json` file to the root of your webproject if not present. Edit the file, be sure to use the latest version, at the time of writing 3.0.239.
 
 ```json
 {
   "isRoot": true,
   "tools": {
     "SignalR.EventAggregatorProxy.AspNetCore.GlobalTool": {
-      "version": "3.0.238",
+      "version": "3.0.239",
       "commands": [
         "SignalR.EventAggregatorProxy.AspNetCore.GlobalTool"
       ]
