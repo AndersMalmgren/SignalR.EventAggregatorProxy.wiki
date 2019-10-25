@@ -26,7 +26,7 @@ First add the tool-manifest `dotnet-tools.json` file to the root of your webproj
 
 ```xml
   <Target Name="BuildContracts" AfterTargets="Build">
-    <Exec Command="dotnet tool restore" />
+    <Exec Command="dotnet tool restore --ignore-failed-sources" />
     <Exec Command="dotnet SignalR.EventAggregatorProxy.AspNetCore.GlobalTool $(OutputPath)SignalR.EventAggregatorProxy.Demo.AspNetCore.dll $(MSBuildProjectDirectory)\wwwroot\js\events.js SignalR.EventAggregatorProxy.Demo.AspNetCore.EventTypeFinder" /> 
   </Target>
 ```
@@ -60,7 +60,7 @@ Make sure it points to the latest version, at the time of writing 2.0.211
 You also need to add a target that generates the output
 
 ```xml
-  <Target Name="BuildContracts --ignore-failed-sources" AfterTargets="Build">
+  <Target Name="BuildContracts" AfterTargets="Build">
     <Exec Command="dotnet signalreventproxy $(OutputPath)SignalR.EventAggregatorProxy.Demo.AspNetCore.EventFinder.dll $(MSBuildProjectDirectory)\wwwroot\js\events.js" />
   </Target>
 ```
