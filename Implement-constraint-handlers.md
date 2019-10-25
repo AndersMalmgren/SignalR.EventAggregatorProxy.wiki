@@ -1,4 +1,6 @@
-As said earlier you define a base class to tell the library which events should be forwarded to the clients. **note:** In dotnet core version of library you no longer need to define base class for events, you instead implement IEventTypeFinder and lists which event you want to proxy. 
+As said earlier you define a base class to tell the library which events should be forwarded to the clients. **note:** In dotnet core version of library you no longer need to define base class for events, you instead implement _IEventTypeFinder_ and lists which event you want to proxy.
+
+ 
 But this is most often not enough, if a client will receive all events fired they will probably be slowed down to a very painful experience. Also there is a security issue with letting all users see all events.
 
 For this the library has a constraint pattern.
