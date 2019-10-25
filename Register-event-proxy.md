@@ -1,5 +1,5 @@
 ### Dot Net Core Pipeline
-The event aggeragator is setup in two steps in Startup.cs, first,
+The event aggregator is setup in two steps in Startup.cs, first,
 ```csharp
 public void ConfigureServices(IServiceCollection services)
 {
