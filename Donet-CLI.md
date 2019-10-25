@@ -60,7 +60,7 @@ Make sure it points to the latest version, at the time of writing 2.0.211
 You also need to add a target that generates the output
 
 ```xml
-  <Target Name="BuildContracts" AfterTargets="Build">
+  <Target Name="BuildContracts --ignore-failed-sources" AfterTargets="Build">
     <Exec Command="dotnet signalreventproxy $(OutputPath)SignalR.EventAggregatorProxy.Demo.AspNetCore.EventFinder.dll $(MSBuildProjectDirectory)\wwwroot\js\events.js" />
   </Target>
 ```
