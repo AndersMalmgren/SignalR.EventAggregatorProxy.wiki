@@ -31,6 +31,12 @@ services
     .AddSingleton<IEventTypeFinder, EventTypeFinder>()
 ```
 
+### Register script proxy
+`UseEventProxy` will inject a dynamic script with all event types declared, register this script like
+```csharp
+<script src="/eventAggregation/events" asp-append-version="true"></script>
+```
+
 ### Dotnet CLI
 
 You can also benefit from buildtime generation of the event proxy by using the CLI method described [here](https://github.com/AndersMalmgren/SignalR.EventAggregatorProxy/wiki/Donet-CLI).
