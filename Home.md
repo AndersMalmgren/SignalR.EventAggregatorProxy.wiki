@@ -18,6 +18,7 @@ Install-Package SignalR.EventAggregatorProxy.AspNetCore
 * [Generic events](https://github.com/AndersMalmgren/SignalR.EventAggregatorProxy/wiki/Generic-events).
 * [Hook up constraint handlers](https://github.com/AndersMalmgren/SignalR.EventAggregatorProxy/wiki/Implement-constraint-handlers).
 * [.NET Client](https://github.com/AndersMalmgren/SignalR.EventAggregatorProxy/wiki/.NET-Client).
+* [Blazor WASM Client](https://github.com/AndersMalmgren/SignalR.EventAggregatorProxy/wiki/Blazor-WASM-Client).
 * [Vue Client](https://github.com/AndersMalmgren/SignalR.EventAggregatorProxy/wiki/Vue-Client).
 * [React Client](https://github.com/AndersMalmgren/SignalR.EventAggregatorProxy/wiki/React-Client).
 * [Angular Client](https://github.com/AndersMalmgren/SignalR.EventAggregatorProxy/wiki/Angular-Client).
