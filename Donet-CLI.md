@@ -6,7 +6,7 @@ It requires you to point out the project that holds the _IEventTypeFinder_, if y
 
 ### tool-manifest
 
-First add the tool-manifest `dotnet-tools.json` file to the root of your webproject if not present. Edit the file, be sure to use the latest version, at the time of writing 3.0.239.
+First add the tool-manifest `dotnet-tools.json` file to the root of your webproject if not present. Edit the file, be sure to use the latest version, at the time of writing 5.2.268.
 
 ```json
 {
