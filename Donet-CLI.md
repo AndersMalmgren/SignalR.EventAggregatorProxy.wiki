@@ -13,7 +13,7 @@ First add the tool-manifest `dotnet-tools.json` file to the root of your webproj
   "isRoot": true,
   "tools": {
     "SignalR.EventAggregatorProxy.AspNetCore.GlobalTool": {
-      "version": "3.0.239",
+      "version": "5.2.268",
       "commands": [
         "SignalR.EventAggregatorProxy.AspNetCore.GlobalTool"
       ]
